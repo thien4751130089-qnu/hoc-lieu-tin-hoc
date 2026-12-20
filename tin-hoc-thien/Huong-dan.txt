@@ -1,0 +1,6 @@
+DÀNH CHO THIỆN
+1. Xem ngoại tuyến: giải nén toàn bộ ZIP, mở Xem-thu.html rồi bấm vào tên bài.
+2. Trên WordPress: vào Plugin → Cài mới → Tải plugin lên, chọn nguyên tệp ZIP, cài và kích hoạt.
+3. Mở trang khóa học, thêm khối Shortcode và nhập [hoc_lieu_thien]. Xem trước rồi lưu trang.
+4. Nếu nhóm dùng trình tạo khóa học riêng: tạo hai chương và bốn bài theo Xem-thu.html, sao chép nội dung từng bài rồi tải các tệp trong thư mục media vào bài tương ứng.
+5. Demo: mở chương Word, chọn bài 1.1, phát video rồi mở Word và PDF. Sang chương PowerPoint, chọn bài 2.1 và tải slide.
